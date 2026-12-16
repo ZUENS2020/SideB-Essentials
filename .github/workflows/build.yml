@@ -1,0 +1,22 @@
+name: Essentials
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        target: [windows-x86_64, linux-x86_64, macos-aarch64, macos-x86_64]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -I verify.py ${{ matrix.target }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SideB-Essentials-${{ matrix.target }}
+          if-no-files-found: error
+          path: |
+            Plugins/*.sbp
+            essentials.json

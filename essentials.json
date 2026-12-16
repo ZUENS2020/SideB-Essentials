@@ -1,0 +1,110 @@
+{
+  "registry": "69b2c9bc404f9d777957b019a3df718ecde6963b",
+  "schema": 1,
+  "targets": {
+    "linux-x86_64": {
+      "javascript": {
+        "commit": "e55b463def453ec4b1c05742618b179be3adb5ef",
+        "path": "plugins/javascript/0.6.0/f77908429b821ef2a607b35971340a87aef5479141fd57404898ddfc691ec94b.sbp",
+        "repository": "ZUENS2020/SideB-Official-Plugins",
+        "revision": 1,
+        "sha256": "f77908429b821ef2a607b35971340a87aef5479141fd57404898ddfc691ec94b",
+        "version": "0.6.0"
+      },
+      "lyrics": {
+        "commit": "e55b463def453ec4b1c05742618b179be3adb5ef",
+        "path": "plugins/lyrics/0.6.1/a0865d1cfda70ca25138613d9c681a0062f21affbf58e6774376f56dfb5f1d92.sbp",
+        "repository": "ZUENS2020/SideB-Official-Plugins",
+        "revision": 1,
+        "sha256": "a0865d1cfda70ca25138613d9c681a0062f21affbf58e6774376f56dfb5f1d92",
+        "version": "0.6.1"
+      },
+      "translation": {
+        "commit": "e55b463def453ec4b1c05742618b179be3adb5ef",
+        "path": "plugins/translation/0.6.0/e864478250aa355a22841fe9a6d96dfab0b7df334b8347b07d3256feb98e9fbe.sbp",
+        "repository": "ZUENS2020/SideB-Official-Plugins",
+        "revision": 1,
+        "sha256": "e864478250aa355a22841fe9a6d96dfab0b7df334b8347b07d3256feb98e9fbe",
+        "version": "0.6.0"
+      }
+    },
+    "macos-aarch64": {
+      "javascript": {
+        "commit": "e55b463def453ec4b1c05742618b179be3adb5ef",
+        "path": "plugins/javascript/0.6.0/87b392d780bfeb279f9b639d56644a51115bb411a54913bcde2204251dc450c5.sbp",
+        "repository": "ZUENS2020/SideB-Official-Plugins",
+        "revision": 2,
+        "sha256": "87b392d780bfeb279f9b639d56644a51115bb411a54913bcde2204251dc450c5",
+        "version": "0.6.0"
+      },
+      "lyrics": {
+        "commit": "e55b463def453ec4b1c05742618b179be3adb5ef",
+        "path": "plugins/lyrics/0.6.1/d93b70dee7a347154241c6d83909d600d4f9fac7e484a21baf2505e6853fecb1.sbp",
+        "repository": "ZUENS2020/SideB-Official-Plugins",
+        "revision": 2,
+        "sha256": "d93b70dee7a347154241c6d83909d600d4f9fac7e484a21baf2505e6853fecb1",
+        "version": "0.6.1"
+      },
+      "translation": {
+        "commit": "e55b463def453ec4b1c05742618b179be3adb5ef",
+        "path": "plugins/translation/0.6.0/788e1b9f929b8bc71d7ff7a30a1832073f72f74b0005a96d27f9fdd15476228c.sbp",
+        "repository": "ZUENS2020/SideB-Official-Plugins",
+        "revision": 2,
+        "sha256": "788e1b9f929b8bc71d7ff7a30a1832073f72f74b0005a96d27f9fdd15476228c",
+        "version": "0.6.0"
+      }
+    },
+    "macos-x86_64": {
+      "javascript": {
+        "commit": "e55b463def453ec4b1c05742618b179be3adb5ef",
+        "path": "plugins/javascript/0.6.0/bedfd6d258133d058158c6967a002bbe2c30172e1265d278a28b08b42a04745a.sbp",
+        "repository": "ZUENS2020/SideB-Official-Plugins",
+        "revision": 3,
+        "sha256": "bedfd6d258133d058158c6967a002bbe2c30172e1265d278a28b08b42a04745a",
+        "version": "0.6.0"
+      },
+      "lyrics": {
+        "commit": "e55b463def453ec4b1c05742618b179be3adb5ef",
+        "path": "plugins/lyrics/0.6.1/54c60203ea32e1f282d086d511590e3c86d5a940d9bde869985f4983aa67a423.sbp",
+        "repository": "ZUENS2020/SideB-Official-Plugins",
+        "revision": 3,
+        "sha256": "54c60203ea32e1f282d086d511590e3c86d5a940d9bde869985f4983aa67a423",
+        "version": "0.6.1"
+      },
+      "translation": {
+        "commit": "e55b463def453ec4b1c05742618b179be3adb5ef",
+        "path": "plugins/translation/0.6.0/4f4992111bbffb9ff1d0563599a186fc53d7a36ff07818130009e287fc6c6000.sbp",
+        "repository": "ZUENS2020/SideB-Official-Plugins",
+        "revision": 3,
+        "sha256": "4f4992111bbffb9ff1d0563599a186fc53d7a36ff07818130009e287fc6c6000",
+        "version": "0.6.0"
+      }
+    },
+    "windows-x86_64": {
+      "javascript": {
+        "commit": "e55b463def453ec4b1c05742618b179be3adb5ef",
+        "path": "plugins/javascript/0.6.0/cc4271df5581d920e122b811e95f990ce2ffe4c436e75b44fa62f755d33cf323.sbp",
+        "repository": "ZUENS2020/SideB-Official-Plugins",
+        "revision": 5,
+        "sha256": "cc4271df5581d920e122b811e95f990ce2ffe4c436e75b44fa62f755d33cf323",
+        "version": "0.6.0"
+      },
+      "lyrics": {
+        "commit": "e55b463def453ec4b1c05742618b179be3adb5ef",
+        "path": "plugins/lyrics/0.6.1/64108466fd8d5c1a2bcdbf2ba849930fbd464a3fa2838fbd237562659d44f5a1.sbp",
+        "repository": "ZUENS2020/SideB-Official-Plugins",
+        "revision": 5,
+        "sha256": "64108466fd8d5c1a2bcdbf2ba849930fbd464a3fa2838fbd237562659d44f5a1",
+        "version": "0.6.1"
+      },
+      "translation": {
+        "commit": "e55b463def453ec4b1c05742618b179be3adb5ef",
+        "path": "plugins/translation/0.6.0/74c632314f5b0d719a7262bf6d1452613de4581e3ad4105a60cf71ce661d3956.sbp",
+        "repository": "ZUENS2020/SideB-Official-Plugins",
+        "revision": 5,
+        "sha256": "74c632314f5b0d719a7262bf6d1452613de4581e3ad4105a60cf71ce661d3956",
+        "version": "0.6.0"
+      }
+    }
+  }
+}
