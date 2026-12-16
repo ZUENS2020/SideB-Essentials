@@ -1,19 +1,12 @@
 # Side B Essentials
 
-面向全新安装的离线基础合集。安装后即可使用本地歌词与翻译，扩展脚本按需启动。基础合集不包含在线服务。
+Side B 0.7.2 起，Windows 安装包和便携播放器均不内嵌插件。首次运行在后台读取此清单，按固定提交号和 SHA-256 从 [Official](https://github.com/ZUENS2020/SideB-Official-Plugins) 获取基础插件。
 
 | 插件 | 用途 |
 | --- | --- |
 | lyrics | 本地时间轴歌词 |
-| translation | 本地双语歌词对齐 |
-| javascript | 按需运行 JavaScript 扩展 |
+| translation | 双语歌词对齐 |
+| javascript | 按需运行脚本 |
+| lrclib | 同步歌词，需另行授权 lrclib.net |
 
-[合集锁文件](essentials.json) · [市场索引](https://github.com/ZUENS2020/SideB-Plugins) · [插件发行仓库](https://github.com/ZUENS2020/SideB-Official-Plugins)
-
-## 构建流程
-
-锁文件固定市场快照以及Windows x64 的三个插件，包含作者仓库、完整提交、路径、版本、构建号和 SHA-256。
-
-CI 对照固定的市场索引，逐项验证下载和包内文件后生成 Windows 基础包。更新时先发布作者仓库，再将新构建登记到市场，最后修改本仓库的快照和锁文件。播放器构建还需显式更新所引用的合集提交与锁文件摘要。已有用户的禁用或移除选择应当保留。
-
-NCM、FFmpeg、在线歌词和 VST3 等插件可从市场另行安装。
+清单变更需先在市场登记，更新 registry 和对应条目，再用 `python verify.py windows-x86_64` 核对来源与文件。NCM、FFmpeg、网易云歌词导入和 VST3 在市场按需安装。
