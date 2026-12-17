@@ -6,7 +6,11 @@ Side B 0.7.2 起，Windows 安装包和便携播放器均不内嵌插件。首�
 | --- | --- |
 | lyrics | 本地时间轴歌词 |
 | translation | 双语歌词对齐 |
-| javascript | 按需运行脚本 |
+| javascript | 按需运行脚本，支持可选的聚合歌词插件 |
 | lrclib | 同步歌词，需另行授权 lrclib.net |
 
 清单变更需先在市场登记，更新 registry 和对应条目，再用 `python verify.py windows-x86_64` 核对来源与文件。NCM、FFmpeg、网易云歌词导入和 VST3 在市场按需安装。
+
+## 许可
+
+本仓库的原创代码采用 [GNU AGPL v3.0 only](https://github.com/ZUENS2020/SideB-Essentials/blob/main/LICENSE)。第三方组件、素材及索引指向的外部项目保留各自许可。
