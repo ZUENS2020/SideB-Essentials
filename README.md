@@ -10,7 +10,7 @@ Side B 0.7.2 起，Windows 安装包和便携播放器均不内嵌插件。首�
 
 在线歌词插件仅在市场按需安装，联网需另行授权。
 
-清单变更需先在市场登记，更新 registry 和对应条目，再用 `python verify.py windows-x86_64` 核对来源与文件。NCM、FFmpeg、网易云歌词导入和 VST3 在市场按需安装。
+清单变更需先在市场登记，使用 `python pin.py <市场完整提交号>` 选择三个已签名的 API 2 原生插件，再用 `python verify.py windows-x86_64` 核对来源与文件。NCM、FFmpeg、网易云歌词导入和 VST3 在市场按需安装。
 
 ## 许可
 
