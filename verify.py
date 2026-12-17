@@ -17,7 +17,7 @@ def fetch(commit, name):
 lock = json.loads(Path("essentials.json").read_bytes())
 platform = sys.argv[1]
 pins = lock["targets"][platform]
-if set(pins) != {"lyrics", "javascript", "translation", "lrclib"} or lock["schema"] != 1:
+if set(pins) != {"lyrics", "javascript", "translation"} or lock["schema"] != 1:
     raise ValueError("unexpected bundle")
 index = json.loads(fetch(lock["registry"], "index.json"))
 out = Path("Plugins")
@@ -35,13 +35,11 @@ for key, pin in pins.items():
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         raw = z.read("plugin.json")
         meta = json.loads(raw)
-        if raw.decode() != item["manifest"] or meta["id"] != key or meta.get("platforms", [] if key=="lrclib" else None) != ([] if key=="lrclib" else [platform]):
+        if raw.decode() != item["manifest"] or meta["id"] != key or meta.get("platforms") != [platform]:
             raise ValueError("invalid metadata")
         worker = "worker.exe" if platform.startswith("windows-") else "worker"
-        if key == "lrclib":
-            worker = "main.js"
-            if meta["kind"] != "js-provider" or meta["domains"] != ["lrclib.net"] or meta["requires"] != ["javascript"]:
-                raise ValueError("unexpected provider")
+        if meta["kind"] != key or not meta.get("signature"):
+            raise ValueError("expected a signed native plugin")
         if sorted(z.namelist()) != sorted(["plugin.json", worker]) or hashlib.sha256(z.read(worker)).hexdigest() != meta["files"][worker]:
             raise ValueError("unexpected worker")
     (out / (key+".sbp")).write_bytes(data)

@@ -11,14 +11,6 @@
         "sha256": "5e637e9e2aadd07f57f05706bede464127f80d55a1da72b9610d3a861b1a478a",
         "version": "1.0.0"
       },
-      "lrclib": {
-        "commit": "92b6b66c1c6f12c8c85c241aa93c393d5d4a340e",
-        "path": "releases/4c3539bc01be749edf716767d1b05da9ee510873/portable/lrclib.sbp",
-        "repository": "ZUENS2020/SideB-Official-Plugins",
-        "revision": 4,
-        "sha256": "fc5571589f6907c70f3f9f5ec0d7c5e07bf9c741915eb308e9ae3ad2d03ef9b0",
-        "version": "1.1.1"
-      },
       "lyrics": {
         "commit": "92b6b66c1c6f12c8c85c241aa93c393d5d4a340e",
         "path": "releases/4c3539bc01be749edf716767d1b05da9ee510873/windows-x86_64/lyrics.sbp",
