@@ -2,9 +2,8 @@
 import json
 import re
 import sys
-from pathlib import Path
 
-from verify import fetch
+from verify import MANIFEST, fetch
 
 TARGET = "windows-x86_64"
 FIELDS = ("repository", "commit", "path", "sha256", "revision", "version")
@@ -35,4 +34,4 @@ def select(commit, index):
 if __name__ == "__main__":
     commit = sys.argv[1]
     result = select(commit, json.loads(fetch(commit, "index.json")))
-    Path("essentials.json").write_bytes((json.dumps(result, sort_keys=True, indent=2) + "\n").encode())
+    MANIFEST.write_bytes((json.dumps(result, sort_keys=True, indent=2) + "\n").encode())

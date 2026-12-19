@@ -1,10 +1,13 @@
-"""Validate one target using the registry tool from a reviewed, fixed commit."""
+"""Validate the default set against a reviewed, immutable registry commit."""
 import hashlib
 import json
 import re
 import subprocess
 import sys
 from pathlib import Path
+
+MANIFEST = Path("essentials-2.1.json")
+
 
 def fetch(commit, name):
     if not re.fullmatch("[a-f0-9]{40}", commit):
@@ -14,7 +17,7 @@ def fetch(commit, name):
         f"https://raw.githubusercontent.com/ZUENS2020/SideB-Plugins/{commit}/{name}"])
 
 if __name__ == "__main__":
-    lock = json.loads(Path("essentials.json").read_bytes())
+    lock = json.loads(MANIFEST.read_bytes())
     platform = sys.argv[1]
     pins = lock["targets"][platform]
     if set(pins) != {"lyrics", "javascript", "translation"} or lock["schema"] != 1:
@@ -40,6 +43,8 @@ if __name__ == "__main__":
             worker = "worker.exe" if platform.startswith("windows-") else "worker"
             if meta["kind"] != key or not meta.get("signature"):
                 raise ValueError("expected a signed native plugin")
+            if key == "javascript" and meta.get("session_protocol") != 1:
+                raise ValueError("missing JavaScript session protocol")
             if sorted(z.namelist()) != sorted(["plugin.json", worker]) or hashlib.sha256(z.read(worker)).hexdigest() != meta["files"][worker]:
                 raise ValueError("unexpected worker")
         (out / (key+".sbp")).write_bytes(data)

@@ -19,4 +19,4 @@ jobs:
           if-no-files-found: error
           path: |
             Plugins/*.sbp
-            essentials.json
+            essentials-2.1.json
