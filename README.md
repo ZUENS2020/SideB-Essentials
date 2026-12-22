@@ -6,9 +6,9 @@ Side B 0.7.2 起，Windows 安装包和便携播放器均不内嵌插件。首�
 | --- | --- |
 | lyrics | 本地时间轴歌词 |
 | translation | 双语歌词对齐 |
-| javascript | 按需运行脚本，支持可选的聚合歌词插件 |
+| javascript | 按需运行脚本，支持独立安装的在线歌词源 |
 
-在线歌词插件仅在市场按需安装，联网需另行授权。
+仅这三项随首次启动下载。网易云歌词与 LRCLIB 同步歌词在[插件市场](https://github.com/ZUENS2020/SideB-Plugins)分别安装、分别授权。需要已有原文补译时，使用 Side B 2.2.1 或更高版本并启用网易云歌词和双语译文。
 
 Side B 2.1 从 [essentials-2.1.json](essentials-2.1.json) 获取支持会话复用的 JavaScript 引擎。2.0 系列仍读取 [essentials.json](essentials.json)，继续使用兼容的引擎。升级播放器会保留已安装的插件，可从插件市场更新。
 
